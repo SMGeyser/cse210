@@ -1,0 +1,3 @@
+Score|145
+EternalGoal|go to the temple often~go to the temple at least twice a week~50
+ChecklistGoal|goal~listing goal test~15~100~3~3
